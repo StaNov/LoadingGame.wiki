@@ -90,6 +90,12 @@ Endings that are not elaborate enough
 
 # UI
 
+## Dialogue system
+
+![img_20160612_142850](https://cloud.githubusercontent.com/assets/4697446/15991191/95f283b2-30ab-11e6-9028-8727ad8b877d.jpg)
+
+Player can only read what thw dwarf says, there are no choices in dialogues.
+
 ## Ending screen
 
 * List of endings with their names, visited endings are highlighted. Currently played ending is highlighted the most.
@@ -107,15 +113,41 @@ Endings that are not elaborate enough
 
 ![img_20160612_142838](https://cloud.githubusercontent.com/assets/4697446/15991190/95d7a402-30ab-11e6-810b-fb874be9ab26.jpg)
 
-# Dialogue system
+# Minimum Viable Product
 
-![img_20160612_142850](https://cloud.githubusercontent.com/assets/4697446/15991191/95f283b2-30ab-11e6-9028-8727ad8b877d.jpg)
+* patient and impatiend endings
+* simple graphics
+* constant-speed loading-bar
+* in English
+* simple sounds
 
-Player can only read what thw dwarf says, there are no choices in dialogues.
+# Plan
+
+* [x] Make game-design document, draw mockups
+* [x] Move it from paper to GitHub wiki
+* [x] Specify MVP
+* [ ] Share on Reddit
+* [ ] Process feedback
+* [ ] Implement MVP
+* [ ] Release MVP as WebGL
+* [ ] Share MVP in WebGL on Reddit
+* [ ] Process feedback
+* [ ] Make Android Developer account
+* [ ] Release on Android
+* [ ] Make updates (other endings, more polish etc.)
 
 # Other
 
 * The game will be localized to English and Czech (I'm czech, so my friends can play it too :) ).
 * The game is locked to landscape.
+
+# Why am I doing this?
+
+I want to be an indie game developer. So this is my first real try to make a non-LudumDare game.
+
+* Taste the feel of how it is like to be an indie.
+* Get some experience in Unity and developing for Android.
+* Try Reddit communication.
+* Get feedback for my work.
 
 ![img_20160612_143012](https://cloud.githubusercontent.com/assets/4697446/15991194/960d0dcc-30ab-11e6-8178-25654aca60e2.jpg)
