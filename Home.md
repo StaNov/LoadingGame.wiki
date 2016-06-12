@@ -1,4 +1,4 @@
-# Loading...
+![](https://cloud.githubusercontent.com/assets/4697446/15991183/7a54a004-30ab-11e6-86ad-7743a6286ea3.jpg)
 
 A short, funny videogame. It's targeted to Android phones a tablets.
 
@@ -20,6 +20,8 @@ You can tap the screen to knock on the door.
 
 You have to learn this by experiment. There is nothing obvious what to do while the loading bar is filling up, so I suppose you will tap the screen at least once :)
 
+![img_20160612_142850](https://cloud.githubusercontent.com/assets/4697446/15991191/95f283b2-30ab-11e6-9028-8727ad8b877d.jpg)
+
 ## Getting tools hidden in door
 
 There are hollow spots in the door. When you tap on them, they do sound of higher pitch than the rest of the door. If you tap on them ten times, the item is revealed. If you tap on the item, you are using the item from that point.
@@ -29,6 +31,9 @@ This mechanic gets revealed in a story. You are told to obtain a hammer. But the
 ## Hammer
 
 The hammer can be obtained from a hollow spot in the door. If you hit a piece of latrine-door while using a hammer, the piece becomes damaged. When you damage all pieces, the latrine falls.
+
+![img_20160612_142936](https://cloud.githubusercontent.com/assets/4697446/15991192/960c7812-30ab-11e6-844d-fe8371877374.jpg)
+![img_20160612_142942](https://cloud.githubusercontent.com/assets/4697446/15991193/960cc09c-30ab-11e6-8265-8bcb1e74f09f.jpg)
 
 ## Matches
 
@@ -75,3 +80,6 @@ If you knock the door just once and after a while once again, this conversation 
   * Donate (opens URL with my wiki-donate-page)
   * My Webpage (in Czech) (opens URL with my wiki)
   * Rate (opens Google Play store with this game)
+
+![img_20160612_142838](https://cloud.githubusercontent.com/assets/4697446/15991190/95d7a402-30ab-11e6-810b-fb874be9ab26.jpg)
+![img_20160612_143012](https://cloud.githubusercontent.com/assets/4697446/15991194/960d0dcc-30ab-11e6-8178-25654aca60e2.jpg)
