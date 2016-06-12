@@ -1,6 +1,6 @@
 ![](https://cloud.githubusercontent.com/assets/4697446/15991183/7a54a004-30ab-11e6-86ad-7743a6286ea3.jpg)
 
-A short, funny videogame. It's targeted to Android phones a tablets.
+A short humorous videogame. It's targeted to Android phones a tablets. With "Stanley Parable"-ish kind of humor.
 
 There is a loading bar filling up. When it fills up, the game is over. Although you can do some actions while the loading bar fills up and twist the story.
 
@@ -23,8 +23,6 @@ The loading bar fills up in irregular speed. Music background supports the curre
 You can tap the screen to knock on the door.
 
 You have to learn this by experiment. There is nothing obvious what to do while the loading bar is filling up, so I suppose you will tap the screen at least once :)
-
-![img_20160612_142850](https://cloud.githubusercontent.com/assets/4697446/15991191/95f283b2-30ab-11e6-9028-8727ad8b877d.jpg)
 
 ## Getting tools hidden in door
 
@@ -55,6 +53,8 @@ Mechanics that are not elaborated enough.
 # Storylines
 
 When the loading bar gets filled up completely, the Patient ending is used regardless of other actions performed.
+
+Each story-end has an achievement to be obtained.
 
 ## Patient ending
 
@@ -103,6 +103,19 @@ Endings that are not elaborate enough
   * Donate (opens URL with my wiki-donate-page)
   * My Webpage (in Czech) (opens URL with my wiki)
   * Rate (opens Google Play store with this game)
+* Cheerful background music :)
 
 ![img_20160612_142838](https://cloud.githubusercontent.com/assets/4697446/15991190/95d7a402-30ab-11e6-810b-fb874be9ab26.jpg)
+
+# Dialogue system
+
+![img_20160612_142850](https://cloud.githubusercontent.com/assets/4697446/15991191/95f283b2-30ab-11e6-9028-8727ad8b877d.jpg)
+
+Player can only read what thw dwarf says, there are no choices in dialogues.
+
+# Other
+
+* The game will be localized to English and Czech (I'm czech, so my friends can play it too :) ).
+* The game is locked to landscape.
+
 ![img_20160612_143012](https://cloud.githubusercontent.com/assets/4697446/15991194/960d0dcc-30ab-11e6-8178-25654aca60e2.jpg)
