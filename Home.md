@@ -126,7 +126,7 @@ Player can only read what thw dwarf says, there are no choices in dialogues.
 * [x] Make game-design document, draw mockups
 * [x] Move it from paper to GitHub wiki
 * [x] Specify MVP
-* [ ] Share on Reddit
+* [x] Share on Reddit
 * [ ] Process feedback
 * [ ] Implement MVP
 * [ ] Release MVP as WebGL
