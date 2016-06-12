@@ -59,3 +59,19 @@ If you knock the door just once and after a while once again, this conversation 
   * Leave me alone!
 * knock
   * Alright, I'm going out. Jeez!
+
+# UI
+
+## Ending screen
+
+* List of endings with their names, visited endings are highlighted. Currently played ending is highlighted the most.
+* Label "More endings are coming soon."
+* Label "If you like this game, please donate creation of next game or watch an ad. Thank you!"
+* Label "Game by StaNov 2016"
+* Button (primary) "Watch an ad and play again"
+* Button "Play again"
+* Buttons
+  * Like me on Facebook (opens URL with my fan page)
+  * Donate (opens URL with my wiki-donate-page)
+  * My Webpage (in Czech) (opens URL with my wiki)
+  * Rate (opens Google Play store with this game)
