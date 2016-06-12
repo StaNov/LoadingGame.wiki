@@ -14,6 +14,10 @@ The loading bar is actually placed on door of a latrine, where a dwarf is making
 
 # Mechanics
 
+## Filling up the loading bar
+
+The loading bar fills up in irregular speed. Music background supports the current speed of loading.
+
 ## Knocking on door
 
 You can tap the screen to knock on the door.
@@ -39,6 +43,15 @@ The hammer can be obtained from a hollow spot in the door. If you hit a piece of
 
 You can obtain matches by tapping a secret hollow spot in the latrine-door. If you hit the latrine-door while using the matches, the latrine gets in fire and burns down.
 
+## Other mechanics
+
+Mechanics that are not elaborated enough.
+
+* Knock knock
+  * When player taps the screen twice in a row, the dwarf says "Who's there?" Can lead to new ending.
+* Zoom in
+  * The heart can be zoomed in. Maybe some other spots too. Can lead to new ending.
+
 # Storylines
 
 When the loading bar gets filled up completely, the Patient ending is used regardless of other actions performed.
@@ -58,12 +71,22 @@ If you knock the door just once and after a while once again, this conversation 
 * knock
   * Just wait a second, ok?
 * knock
+  * You can't speed up my guts that way! You know it, right?
+* knock
   * Fine, you know what? I'll be here even longer!
 * (loading bar rewinds to the very beginning)
 * knock
   * Leave me alone!
 * knock
-  * Alright, I'm going out. Jeez!
+  * Oh my god, I'm going out, okay?! Jeez!
+
+## Other endings
+
+Endings that are not elaborate enough
+
+* Make dwarf laugh/cry
+  * Throw stones through the heart-shaped hole until the dwarf starts crying and run away. He can tell us some story about himself. Maybe it's too sad for this kind of game...
+* Other endings based on other mechanics.
 
 # UI
 
