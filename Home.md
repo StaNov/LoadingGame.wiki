@@ -141,13 +141,4 @@ Player can only read what thw dwarf says, there are no choices in dialogues.
 * The game will be localized to English and Czech (I'm czech, so my friends can play it too :) ).
 * The game is locked to landscape.
 
-# Why am I doing this?
-
-I want to be an indie game developer. So this is my first real try to make a non-LudumDare game.
-
-* Taste the feel of how it is like to be an indie.
-* Get some experience in Unity and developing for Android.
-* Try Reddit communication.
-* Get feedback for my work.
-
 ![img_20160612_143012](https://cloud.githubusercontent.com/assets/4697446/15991194/960d0dcc-30ab-11e6-8178-25654aca60e2.jpg)
