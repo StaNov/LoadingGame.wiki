@@ -1,4 +1,4 @@
-![](https://cloud.githubusercontent.com/assets/4697446/15991183/7a54a004-30ab-11e6-86ad-7743a6286ea3.jpg)
+![](https://raw.githubusercontent.com/StaNov/LoadingGame/master/PlayStoreGraphics/MainGraphics.png)
 
 A short humorous videogame. It's targeted to Android phones a tablets. With "Stanley Parable"-ish kind of humor.
 
