@@ -1,12 +1,10 @@
-When the loading bar gets filled up completely, the Patient ending is used regardless of other actions performed.
-
 Each story-end has an achievement to be obtained.
 
-## Patient ending
+## Patient Ending
 
 You just wait for the loading bar to fill up. The latrine-door gets opened, flushing sound is played and dwarf gets out.
 
-## Impatient ending
+## Impatient Ending
 
 If you knock the door just once and after a while once again, this conversation gets played:
 
@@ -26,10 +24,16 @@ If you knock the door just once and after a while once again, this conversation 
 * knock
   * Oh my god, I'm going out, okay?! Jeez!
 
+## Interrupted Ending
+
+Achieved when some dialogue has been started, but loading bar got filled up before the dialogue was finished.
+
 ## Other endings
 
 Endings that are not elaborate enough
 
 * Make dwarf laugh/cry
   * Throw stones through the heart-shaped hole until the dwarf starts crying and run away. He can tell us some story about himself. Maybe it's too sad for this kind of game...
-* Other endings based on other mechanics.
+* zoom ending
+* yelling ending
+* shake ending
