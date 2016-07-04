@@ -37,3 +37,6 @@ Endings that are not elaborate enough
 * zoom ending
 * yelling ending
 * shake ending
+* drag ending
+* hammer ending
+* matches ending
