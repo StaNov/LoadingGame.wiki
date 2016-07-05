@@ -46,13 +46,17 @@ When player shakes their phone, special dialogue is triggered.
 * Huh, I got an idea! Give me a second...
 * Okay, I'm coming out!
 
-## Cone ending
+## Not finished ending
 
-When the heart is clicked, new dialogue begins.
+When the heart is clicked, new dialogue begins. And sound of flying cone is played.
 
 * Hey! Stop it!
 * Don't throw your cones at me!
-* ... maybe some story about dwarf, why is he poooping here etc.
+* Okay, I know this is YOUR latrine!
+* But it was the only one nearby!
+* Have some mercy with a dwarf in need!
+* What if you were in my shoes!
+* You know what? Your latrine doesn't deserve my package!
 
 ## Other endings
 
