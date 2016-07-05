@@ -40,3 +40,4 @@ Endings that are not elaborate enough
 * drag ending
 * hammer ending
 * matches ending
+* knock knock ending
