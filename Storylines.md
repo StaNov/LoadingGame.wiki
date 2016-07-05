@@ -46,15 +46,20 @@ When player shakes their phone, special dialogue is triggered.
 * Huh, I got an idea! Give me a second...
 * Okay, I'm coming out!
 
+## Cone ending
+
+When the heart is clicked, new dialogue begins.
+
+* Hey! Stop it!
+* Don't throw your cones at me!
+* ... maybe some story about dwarf, why is he poooping here etc.
+
 ## Other endings
 
 Endings that are not elaborate enough
 
-* Make dwarf laugh/cry
-  * Throw stones through the heart-shaped hole until the dwarf starts crying and run away. He can tell us some story about himself. Maybe it's too sad for this kind of game...
 * zoom ending
 * yelling ending
-* shake ending
 * drag ending
 * hammer ending
 * matches ending
