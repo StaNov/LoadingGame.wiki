@@ -36,6 +36,16 @@ When impatient ending has been unlocked, conversation with hints to other ending
 
 When player shakes their phone, special dialogue is triggered.
 
+* Hey! Don't shake with me!
+* Seriously! Do you know what can happen?
+* (music stops playing, loading bar disappears, just dialogue lines line by line from now on)
+* NOOOOOO!!!
+* Oh my god...
+* It's... everywhere...
+* How am I supposed to come out? So embarrassing...
+* Huh, I got an idea! Give me a second...
+* Okay, I'm coming out!
+
 ## Other endings
 
 Endings that are not elaborate enough
