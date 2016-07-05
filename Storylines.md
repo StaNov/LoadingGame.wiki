@@ -1,10 +1,10 @@
 Each story-end has an achievement to be obtained.
 
-## Patient Ending
+## Patient Ending :white_check_mark:
 
 You just wait for the loading bar to fill up. The latrine-door gets opened, flushing sound is played and dwarf gets out.
 
-## Impatient Ending
+## Impatient Ending :white_check_mark:
 
 If you knock the door just once and after a while once again, this conversation gets played:
 
@@ -24,9 +24,17 @@ If you knock the door just once and after a while once again, this conversation 
 * knock
   * Oh my god, I'm going out, okay?! Jeez!
 
-## Interrupted Ending
+## Interrupted Ending :white_check_mark:
 
 Achieved when some dialogue has been started, but loading bar got filled up before the dialogue was finished.
+
+## Impatient ending revisited :large_blue_circle: 
+
+When impatient ending has been unlocked, conversation with hints to other endings occure.
+
+## Shake ending
+
+When player shakes their phone, special dialogue is triggered.
 
 ## Other endings
 
