@@ -46,7 +46,7 @@ When player shakes their phone, special dialogue is triggered.
 * Huh, I got an idea! Give me a second...
 * Okay, I'm coming out!
 
-## Not finished ending
+## Throw Out Ending
 
 When the heart is clicked, new dialogue begins. And sound of flying cone is played.
 
