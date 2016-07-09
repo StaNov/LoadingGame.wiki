@@ -28,11 +28,19 @@ If you knock the door just once and after a while once again, this conversation 
 
 Achieved when some dialogue has been started, but loading bar got filled up before the dialogue was finished.
 
-## Impatient ending revisited :large_blue_circle: 
+## Throw Out Ending :white_check_mark:
 
-When impatient ending has been unlocked, conversation with hints to other endings occure.
+When the heart is clicked, new dialogue begins. And sound of flying cone is played.
 
-## Shake ending
+* Hey! Stop it!
+* Don't throw your cones at me!
+* Okay, I know this is YOUR latrine!
+* But it was the only one nearby!
+* Have some mercy with a dwarf in need!
+* What if you were in my shoes!
+* You know what? Your latrine doesn't deserve my package!
+
+## Shake ending :white_check_mark:
 
 When player shakes their phone, special dialogue is triggered.
 
@@ -46,17 +54,9 @@ When player shakes their phone, special dialogue is triggered.
 * Huh, I got an idea! Give me a second...
 * Okay, I'm coming out!
 
-## Throw Out Ending
+## Impatient ending revisited :large_blue_circle: 
 
-When the heart is clicked, new dialogue begins. And sound of flying cone is played.
-
-* Hey! Stop it!
-* Don't throw your cones at me!
-* Okay, I know this is YOUR latrine!
-* But it was the only one nearby!
-* Have some mercy with a dwarf in need!
-* What if you were in my shoes!
-* You know what? Your latrine doesn't deserve my package!
+When impatient ending has been unlocked, conversation with hints to other endings occure.
 
 ## Other endings
 
