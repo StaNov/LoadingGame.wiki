@@ -54,6 +54,10 @@ When player shakes their phone, special dialogue is triggered.
 * Huh, I got an idea! Give me a second...
 * Okay, I'm coming out!
 
+## Drag ending :white_check_mark:
+
+Loading bar can be dragged all way to the right. When is dragged there, ending dialogue is triggered.
+
 ## Impatient ending revisited :large_blue_circle: 
 
 When impatient ending has been unlocked, conversation with hints to other endings occure.
@@ -64,7 +68,6 @@ Endings that are not elaborate enough
 
 * zoom ending
 * yelling ending
-* drag ending
 * hammer ending
 * matches ending
 * knock knock ending
