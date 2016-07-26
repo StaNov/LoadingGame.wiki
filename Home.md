@@ -93,13 +93,10 @@ Player can only read what thw dwarf says, there are no choices in dialogues.
 * [x] Move it from paper to GitHub wiki
 * [x] Specify MVP
 * [x] Share on Reddit
-* [ ] Process feedback
-* [ ] Implement MVP
-* [ ] Release MVP as WebGL
-* [ ] Share MVP in WebGL on Reddit
-* [ ] Process feedback
-* [ ] Make Android Developer account
-* [ ] Release on Android
+* [x] Process feedback
+* [x] Implement MVP
+* [x] Make Android Developer account
+* [x] Release on Android
 * [ ] Make updates (other endings, more polish etc.)
 
 # Other
